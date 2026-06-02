@@ -1,0 +1,5 @@
+# PDF批量处理依赖包
+PyPDF2>=3.0.0
+requests>=2.28.0
+openpyxl>=3.1.0
+PyMuPDF>=1.23.0  # 用于 Umi-OCR 逐页图片OCR
